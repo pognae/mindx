@@ -1,0 +1,106 @@
+/* 기본(카본) — .mm-app[data-theme]에서 덮어씀 */
+.mm-app[data-theme='carbon'] {
+  --mm-bg: #0f1116;
+  --mm-panel: #161922;
+  --mm-fg: #e8eaef;
+  --mm-muted: #8b919d;
+  --mm-border: #2a2f3a;
+  --mm-node: #1c2130;
+  --mm-node-root: #222a3d;
+  --mm-accent: #6ee7b7;
+  --mm-accent-border: rgba(110, 231, 183, 0.45);
+  --mm-edge: #4b5568;
+  --mm-dot: #2a3140;
+  --mm-btn: #252a38;
+  --mm-btn-hover: #2e3548;
+  --mm-minimap-node: #6ee7b7;
+  --mm-minimap-mask: rgba(15, 17, 22, 0.88);
+  --mm-collapse-bg: rgba(255, 255, 255, 0.06);
+  --mm-collapse-hover: rgba(255, 255, 255, 0.12);
+}
+
+.mm-app[data-theme='paper'] {
+  --mm-bg: #f4f2ea;
+  --mm-panel: #ebe7dc;
+  --mm-fg: #1a1c1f;
+  --mm-muted: #5c6168;
+  --mm-border: #d5d0c4;
+  --mm-node: #ffffff;
+  --mm-node-root: #fff8e7;
+  --mm-accent: #b45309;
+  --mm-accent-border: rgba(180, 83, 9, 0.35);
+  --mm-edge: #9a9488;
+  --mm-dot: #cfc8ba;
+  --mm-btn: #e8e3d8;
+  --mm-btn-hover: #ddd8cc;
+  --mm-minimap-node: #b45309;
+  --mm-minimap-mask: rgba(244, 242, 234, 0.92);
+  --mm-collapse-bg: rgba(0, 0, 0, 0.05);
+  --mm-collapse-hover: rgba(0, 0, 0, 0.09);
+}
+
+.mm-app[data-theme='ocean'] {
+  --mm-bg: #0a1628;
+  --mm-panel: #0f1f35;
+  --mm-fg: #e2edf8;
+  --mm-muted: #8aa0b8;
+  --mm-border: #1f3555;
+  --mm-node: #112640;
+  --mm-node-root: #153252;
+  --mm-accent: #38bdf8;
+  --mm-accent-border: rgba(56, 189, 248, 0.45);
+  --mm-edge: #3d5a80;
+  --mm-dot: #1a3050;
+  --mm-btn: #153252;
+  --mm-btn-hover: #1a3d66;
+  --mm-minimap-node: #38bdf8;
+  --mm-minimap-mask: rgba(10, 22, 40, 0.9);
+  --mm-collapse-bg: rgba(255, 255, 255, 0.06);
+  --mm-collapse-hover: rgba(255, 255, 255, 0.12);
+}
+
+.mm-app[data-theme='ember'] {
+  --mm-bg: #1a1010;
+  --mm-panel: #241616;
+  --mm-fg: #fce8e8;
+  --mm-muted: #c4a0a0;
+  --mm-border: #3d2828;
+  --mm-node: #2c1a1a;
+  --mm-node-root: #3a2220;
+  --mm-accent: #fb923c;
+  --mm-accent-border: rgba(251, 146, 60, 0.45);
+  --mm-edge: #8b5a4a;
+  --mm-dot: #3d2828;
+  --mm-btn: #352020;
+  --mm-btn-hover: #422828;
+  --mm-minimap-node: #fb923c;
+  --mm-minimap-mask: rgba(26, 16, 16, 0.9);
+  --mm-collapse-bg: rgba(255, 255, 255, 0.06);
+  --mm-collapse-hover: rgba(255, 255, 255, 0.12);
+}
+
+:root {
+  font-family: system-ui, 'Segoe UI', Roboto, 'Apple SD Gothic Neo', sans-serif;
+  line-height: 1.4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
